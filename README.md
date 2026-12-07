@@ -43,7 +43,7 @@ This is a single snapshot of product listings and ratings. It cannot show who bu
 
 ## Tools
 
-Excel (formulas and charts). Data cleaning and workbook build done with Python.
+Excel (formulas and charts).
 
 ## Contact
 
